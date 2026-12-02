@@ -437,7 +437,7 @@ export default function App() {
               </div>
 
               <div className="grid gap-5 lg:grid-cols-12">
-                <div className="overflow-x-auto rounded-2xl border border-white/10 bg-[#0b121f] lg:col-span-8">
+                <div className="min-w-0 overflow-x-auto rounded-2xl border border-white/10 bg-[#0b121f] lg:col-span-8">
                   <table className="w-full text-left font-mono text-xs">
                     <thead className="border-b border-white/10 bg-black/40 text-[10px] text-slate-400 uppercase">
                       <tr>
@@ -481,7 +481,7 @@ export default function App() {
                 </div>
 
                 {selectedPacket && (
-                  <div className="space-y-3 rounded-2xl border border-white/10 bg-[#0b121f] p-5 lg:col-span-4">
+                  <div className="min-w-0 space-y-3 rounded-2xl border border-white/10 bg-[#0b121f] p-5 lg:col-span-4">
                     <p className="font-mono text-[10px] font-bold text-emerald-400 uppercase">
                       Frame #{selectedPacket.id} Inspector
                     </p>
@@ -500,7 +500,7 @@ export default function App() {
                       <p className="mb-1 font-mono text-[10px] text-slate-400 uppercase">
                         Hex Payload Preview
                       </p>
-                      <pre className="rounded-xl bg-black/50 p-3 font-mono text-[11px] text-emerald-300">
+                      <pre className="overflow-x-auto whitespace-pre-wrap break-all rounded-xl bg-black/50 p-3 font-mono text-[11px] text-emerald-300">
                         {selectedPacket.hex}
                       </pre>
                     </div>
