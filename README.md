@@ -4,10 +4,16 @@
 
 **Enterprise Security Operations & Threat Intelligence Suite**
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-cyberguard--soc--abhay.netlify.app-10B981?style=for-the-badge&logo=netlify&logoColor=white)](https://cyberguard-soc-abhay.netlify.app)
 [![React](https://img.shields.io/badge/React-19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![Security Modules](https://img.shields.io/badge/SOC_Modules-5_Integrated-10B981?style=for-the-badge)](#)
-[![Netlify Ready](https://img.shields.io/badge/Netlify-Ready-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://www.netlify.com/)
+
+<br/>
+
+<p align="center">
+  <img src="./docs/soc-preview.png" alt="CyberGuard SOC Live Dashboard" width="85%" />
+</p>
 
 [Modules](#-integrated-soc-modules) • [Architecture](#-project-structure) • [Run Locally](#-run-locally)
 
